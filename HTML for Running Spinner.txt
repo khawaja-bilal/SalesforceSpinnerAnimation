@@ -1,0 +1,46 @@
+
+        <!-- Running Man Animation for Delete -->
+        <template if:true={isDeleting}>
+            <div class="delete-overlay">
+                <div class="running-scene">
+                    <!-- Running Businessman -->
+                    <div class="runner">
+                        <!-- Hat -->
+                        <div class="runner-hat">
+                            <div class="hat-top"></div>
+                            <div class="hat-brim"></div>
+                        </div>
+                        <!-- Head -->
+                        <div class="runner-head">
+                            <div class="runner-eye"></div>
+                        </div>
+                        <!-- Body -->
+                        <div class="runner-body">
+                            <div class="runner-tie"></div>
+                        </div>
+                        <!-- Arms -->
+                        <div class="runner-arm-back"></div>
+                        <div class="runner-arm-front">
+                            <!-- Documents -->
+                            <div class="documents">
+                                <div class="doc doc-1"></div>
+                                <div class="doc doc-2"></div>
+                                <div class="doc doc-3"></div>
+                            </div>
+                        </div>
+                        <!-- Legs -->
+                        <div class="runner-leg-back"></div>
+                        <div class="runner-leg-front"></div>
+                    </div>
+                    <!-- Flying Papers Trail -->
+                    <div class="paper-trail">
+                        <div class="flying-paper paper-1"></div>
+                        <div class="flying-paper paper-2"></div>
+                        <div class="flying-paper paper-3"></div>
+                    </div>
+                    <!-- Dust Trail -->
+                    <div class="run-dust"></div>
+                </div>
+                <p class="delete-text">Removing vendors...</p>
+            </div>
+        </template>
